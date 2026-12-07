@@ -1,0 +1,11 @@
+{
+  "name": "lab5-1-devops-pipeline",
+  "version": "1.0.0",
+  "description": "DevOps CI/CD demonstration application",
+  "scripts": {
+    "test": "htmlhint index.html"
+  },
+  "devDependencies": {
+    "htmlhint": "0.16.3"
+  }
+}

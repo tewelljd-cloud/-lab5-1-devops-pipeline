@@ -1,4 +1,5 @@
 
+
 pipeline {
     agent any
 
@@ -90,6 +91,7 @@ pipeline {
                         kubectl get ingress
                         kubectl get endpoints dev-service
                         kubectl get pods --show-labels
+                        kubectl describe ingress lab5-1-ingress
                     '''
                 }
             }

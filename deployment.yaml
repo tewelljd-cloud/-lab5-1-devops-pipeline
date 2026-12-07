@@ -39,7 +39,7 @@ metadata:
   name: lab5-1-ingress
 spec:
   rules:
-  - host: lab5-1.10.48.229.171.nip.io
+  - host: 10.48.229.171.nip.io
     http:
       paths:
       - path: /
